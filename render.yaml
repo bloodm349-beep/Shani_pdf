@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: shani-pdf-editor
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SESSION_HOURS
+        value: 6
+      - key: MAX_UPLOAD_MB
+        value: 50
